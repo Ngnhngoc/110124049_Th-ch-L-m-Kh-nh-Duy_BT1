@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  web-static:
+    build: .
+    image: webgt:v2
+    container_name: gtcontainer
+    ports:
+      - "3000:80"  
